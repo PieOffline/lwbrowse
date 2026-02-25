@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+
+# NuGet packages
+packages/
+*.nupkg
+project.lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / server
+server/node_modules/
+server/.env
+
+# Publish output
+publish/
