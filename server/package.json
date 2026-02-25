@@ -1,0 +1,15 @@
+{
+  "name": "lwbrowse-server",
+  "version": "1.0.0",
+  "description": "LwBrowse relay server — receives WebSocket tunnel connections and proxies traffic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
